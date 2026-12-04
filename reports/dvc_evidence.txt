@@ -1,0 +1,18 @@
+MLOps Assignment 1 - DVC Tracking Evidence
+
+$ dvc --version
+3.67.1
+
+$ dvc status
+Data and pipelines are up to date.
+
+$ ls -1 data/raw/synthetic_diabetes.csv.dvc data/processed.dvc models.dvc
+data/processed.dvc
+data/raw/synthetic_diabetes.csv.dvc
+models.dvc
+
+$ git log --oneline -1
+4ba891d Assignment 1: diabetes classification with DVC tracking
+
+$ git status --short
+(clean)

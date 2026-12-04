@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall
+Random Forest,1.0,1.0,1.0
+Logistic Regression,0.96,0.9855769230769231,0.9520123839009288
+Support Vector Machine,0.958,0.9808917197452229,0.9535603715170279
